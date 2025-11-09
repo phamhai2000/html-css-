@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  background-image: url("back.jpg");
+  background-repeat: repeat-x;
+  font-weight: bold;
+  font-size: 3em;
+  color: #663333;
+  padding: 20px 0;
+  position: sticky;
+  padding-right: 400px;
+  text-align: center;
+}
+.nav {
+  line-height: 3em;
+  background-color: #ffcccc;
+  padding: 20px;
+  width: 200px;
+}
+main {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+section {
+  flex: 1;
+}
+.table {
+  border: double 5px #000;
+  display: flex;
+  margin: 20px 0;
+}
+.table02 {
+  border-left: #000 1px solid;
+  margin-left: 205px;
+  padding-right: 240px;
+}
+.img {
+  padding-left: 5px;
+}
+.table01,
+.table02 {
+  flex: 1;
+  padding: 20px;
+}
+.footer {
+  text-align: center; /* Căn giữa nội dung footer */
+  padding: 20px 0; /* Khoảng trên/dưới */
+  background-color: #f9f9f9; /* Màu nền nhạt */
+}
+
+.footer a {
+  color: #663333; /* Màu cho link trong footer */
+  text-decoration: none; /* Bỏ gạch chân cho link */
+}
